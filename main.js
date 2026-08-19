@@ -33,18 +33,7 @@ funcion geraSenha(){
     let numeroAleatorio=Math.random()*letrasMaiusculas.length
     numeroAleatorio=Math.floor(numeroAleatorio);
     console.log(letrasMaiusculas[numeroAleatorio]);
-    
 
 }
 }
-
-
-
-
-
-
-
-
-
-
-
+CampoSenha.value-letrasMaiusculas;
